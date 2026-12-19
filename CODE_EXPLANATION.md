@@ -1,6 +1,6 @@
 # Anomaly Shift — Complete Coursework 1 Code Guide
 **Module:** CST 2120 Web Applications and Databases (Coursework 1)  
-**Student:** Manan Arora (ID: [removed])  
+**Author:** Manan Arora  
 **Tutor:** Dr. Sumitra Kotipalli | **Lecturer:** David Gamez  
 **Folder:** `anomaly-shift/` (Final Submission Version)
 
