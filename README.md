@@ -15,7 +15,7 @@ Players act as a night security officer at Checkpoint Terminal 01 (23:00 to 07:0
   * **Ext 311** — Biochemistry Labs (bio-sample clearance confirmation)
 * 👤 **Animated Vector Sprite Sheets** — 11 bespoke character encounters illustrated in crisp SVG with three-frame stepped CSS keyframe animations simulating the physical action of presenting ID badges to the inspection booth.
 * 🎲 **Dynamic Replayability** — Implements the **Fisher-Yates shuffle algorithm** on visitor queues to ensure arrival orders vary across playthroughs.
-* 🔐 **Cryptographic Password Security** — Authentication in `js/auth.js` leverages the native **Web Crypto API** (`crypto.subtle`) using **PBKDF2 with SHA-256**, random salts, and 100,000 iterations. Includes reserved username collision protection and automatic credential migration.
+* 🔐 **Cryptographic Password Security** — Authentication in `js/auth.js` leverages the native **Web Crypto API** (`crypto.subtle`) using **PBKDF2 with SHA-256**, random salts, and 600,000 iterations. Includes reserved username collision protection and automatic credential migration.
 * 🚨 **Escalating Threat Levels** — Three distinct shifts progressing from standard credential checks (Green Protocol) to amber alert and full bio-containment lockdown (Red Alert), governed by a 3-Strike breach protocol.
 * 🏆 **Leaderboards & Guest Access** — Session-based guest trials and persistent officer profiles with accuracy ratings and high-score rankings stored via `localStorage` and `sessionStorage`.
 * ⚡ **Zero Runtime Dependencies** — Pure web standards: no external frameworks, bundlers, or heavy game engines. Fast load times and accessible in any modern browser.
@@ -56,6 +56,7 @@ Players act as a night security officer at Checkpoint Terminal 01 (23:00 to 07:0
 │   ├── surveillance_bg.jpg              # Atmospheric surveillance backdrop
 │   ├── sounds/                          # Audio effects (alarm, stamp, keypad beep)
 │   └── visitors/                        # 11 animated character SVG sprite sheets
+├── CODE_EXPLANATION.md                  # How the code works, file by file
 └── Anomaly Shift - Portfolio Demo.mp4   # Video demonstration of gameplay mechanics
 ```
 
@@ -63,14 +64,14 @@ Players act as a night security officer at Checkpoint Terminal 01 (23:00 to 07:0
 
 ## 🚀 Running Locally
 
-No package managers or build steps required. Simply clone the repository and open `index.html` in any browser:
+No package managers or build steps required. Clone the repository:
 
 ```bash
 git clone https://github.com/MananArora366/anomaly-shift.git
 cd anomaly-shift
 ```
 
-To run with a lightweight local web server (recommended for module script loading):
+Then start a small local web server. The game page uses JavaScript modules, which browsers block when a file is opened directly:
 
 ```bash
 # Python 3
